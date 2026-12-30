@@ -5,6 +5,8 @@
 // @description:zh-CN  抖音网页版作品下载：当前视频/图集下载、清晰度选择、文件名模板、下载历史去重（同作品已下载自动跳过）、下载历史查看与跳转原作品、Alt+S 选择模式批量下载。个人自用，界面思路参考 TikTokHelper。
 // @namespace    douyin-downloader-custom
 // @version      0.1.7
+// @updateURL   https://raw.githubusercontent.com/Nolan-0911/userscripts/main/scripts/%E6%8A%96%E9%9F%B3%E4%B8%8B%E8%BD%BD%E6%8F%92%E4%BB%B6.user.js
+// @downloadURL https://raw.githubusercontent.com/Nolan-0911/userscripts/main/scripts/%E6%8A%96%E9%9F%B3%E4%B8%8B%E8%BD%BD%E6%8F%92%E4%BB%B6.user.js
 // @author       personal
 // @match        https://www.douyin.com/*
 // @match        https://douyin.com/*

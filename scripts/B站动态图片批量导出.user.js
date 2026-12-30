@@ -2,6 +2,8 @@
 // @name         B站动态图片批量导出
 // @namespace    local.bilibili.dynamic-image-export
 // @version      1.0.7
+// @updateURL   https://raw.githubusercontent.com/Nolan-0911/userscripts/main/scripts/B%E7%AB%99%E5%8A%A8%E6%80%81%E5%9B%BE%E7%89%87%E6%89%B9%E9%87%8F%E5%AF%BC%E5%87%BA.user.js
+// @downloadURL https://raw.githubusercontent.com/Nolan-0911/userscripts/main/scripts/B%E7%AB%99%E5%8A%A8%E6%80%81%E5%9B%BE%E7%89%87%E6%89%B9%E9%87%8F%E5%AF%BC%E5%87%BA.user.js
 // @description  在 UP 主空间动态页批量导出全部动态里的图片；命名格式、变量与打包方式沿用 Bilibili-Evolved「图片批量导出」组件
 // @author       个人自用
 // @match        https://space.bilibili.com/*

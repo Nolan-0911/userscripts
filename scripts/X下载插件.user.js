@@ -10,6 +10,8 @@
 // @author      ShanksSU
 // @namespace    https://github.com/ShanksSU/twitter-media-downloader-custom
 // @version     0.8.49
+// @updateURL   https://raw.githubusercontent.com/Nolan-0911/userscripts/main/scripts/X%E4%B8%8B%E8%BD%BD%E6%8F%92%E4%BB%B6.user.js
+// @downloadURL https://raw.githubusercontent.com/Nolan-0911/userscripts/main/scripts/X%E4%B8%8B%E8%BD%BD%E6%8F%92%E4%BB%B6.user.js
 // @match       https://twitter.com/*
 // @match       https://x.com/*
 // @noframes
@@ -26,7 +28,7 @@
 // @connect     video.twimg.com
 // @connect     cdn.syndication.twimg.com
 // @license     MIT
-// 定制版：不声明 @downloadURL / @updateURL，避免被上游 Greasyfork 版本自动覆盖。
+// 定制版：@downloadURL / @updateURL 指向 Nolan-0911/userscripts 自建仓库，避免被上游 Greasyfork 版本自动覆盖。
 // ==/UserScript==
 
 class Config {

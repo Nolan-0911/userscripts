@@ -2,6 +2,8 @@
 // @name         Instagram 主页链接采集
 // @namespace    local.instagram-link-collector
 // @version      1.2.0
+// @updateURL   https://raw.githubusercontent.com/Nolan-0911/userscripts/main/scripts/Instagram%E9%93%BE%E6%8E%A5%E9%87%87%E9%9B%86.user.js
+// @downloadURL https://raw.githubusercontent.com/Nolan-0911/userscripts/main/scripts/Instagram%E9%93%BE%E6%8E%A5%E9%87%87%E9%9B%86.user.js
 // @description  按 Instagram 主页网格的实际展示顺序（从上到下、每行从左到右）自动滚动收集该用户所有帖子链接（图片、轮播、视频/Reels，每帖只输出一条主帖链接）；支持分批复制、复制全部、导出 TXT。
 // @match        https://www.instagram.com/*
 // @match        https://instagram.com/*

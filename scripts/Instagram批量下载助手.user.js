@@ -2,6 +2,8 @@
 // @name         sssinstagram 批量下载助手
 // @namespace    local.sssinstagram-batch
 // @version      1.0.4
+// @updateURL   https://raw.githubusercontent.com/Nolan-0911/userscripts/main/scripts/Instagram%E6%89%B9%E9%87%8F%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js
+// @downloadURL https://raw.githubusercontent.com/Nolan-0911/userscripts/main/scripts/Instagram%E6%89%B9%E9%87%8F%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js
 // @description  在 sssinstagram 页面批量解析 Instagram 链接，自动下载全部图片和视频；按导入顺序编号，文件名沿用标题样式（001_标题-1.png）；点「开始 / 继续」优先重试失败项并常驻显示失败原因
 // @match        https://sssinstagram.com/*
 // @match        https://www.sssinstagram.com/*

@@ -3,6 +3,8 @@
 // @name:zh-CN   bsky 媒体下载（个人版）
 // @namespace    local.bsky.personal
 // @version      1.1.0
+// @updateURL   https://raw.githubusercontent.com/Nolan-0911/userscripts/main/scripts/bsky%20%E5%AA%92%E4%BD%93%E4%B8%8B%E8%BD%BD%EF%BC%88%E4%B8%AA%E4%BA%BA%E7%89%88%EF%BC%89.user.js
+// @downloadURL https://raw.githubusercontent.com/Nolan-0911/userscripts/main/scripts/bsky%20%E5%AA%92%E4%BD%93%E4%B8%8B%E8%BD%BD%EF%BC%88%E4%B8%AA%E4%BA%BA%E7%89%88%EF%BC%89.user.js
 // @description  个人自用：一键保存 bsky 图片/视频；不含自动更新和外链元数据。
 // @author       个人自用
 // @match        https://bsky.app/*
